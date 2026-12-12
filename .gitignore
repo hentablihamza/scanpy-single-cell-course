@@ -1,0 +1,20 @@
+# datasets downloaded by scanpy and any files written by the notebooks
+data/
+write/
+cache/
+*.h5ad
+*.h5
+
+# python and jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
